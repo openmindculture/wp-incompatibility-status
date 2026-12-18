@@ -2,9 +2,10 @@
 /**
  * @package	incompatibility-status
  * @author	Ingo Steinke
- * @version 1.4.0
+ * @version 1.3.9
  *
  * @wordpress-plugin
+ * Version: 1.3.9
  * Plugin Name: Incompatibility Status
  * Text Domain: incompatibility-status
  * Plugin URI: https://github.com/openmindculture/wp-incompatibility-status/
@@ -12,7 +13,6 @@
  * Short Description: Show Gutenberg Incompatibility Status in WP-Admin
  * License: GPLv2 or later
  * License URI: http://www.gnu.org/licenses/gpl-2.0.html
- * Version: 1.4.0
  * Author: openmindculture
  * Author URI: https://wordpress.org/support/users/openmindculture/
  * Requires at least: 6.0

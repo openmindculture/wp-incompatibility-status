@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.4.0] - unreleased
+## [1.3.9] - 2026-12-18
 
 - WordPress 7.2 compatibility
 - tested up to 7.2 (tested with WP 7.2, PHP 8.6, SQL 8)
